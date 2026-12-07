@@ -40,7 +40,7 @@ This project is built and maintained as part of **Leng Son Meng's** production e
 
 ## ✨ Key Features
 
-### 1. 🎯 Kira-Inspired High-Converting Storefront
+### 1. 🎯 KesorTopup-Inspired High-Converting Storefront
 - **Dynamic Promo Hero Slider**: Multi-slide event banner with fast-action denomination chips (e.g., *800 Robux for $9.99*, *MLBB Weekly Pass for $1.99*, *Steam $10 for $10.60*).
 - **Category Shortcut Cards**: High-contrast, tactile shortcut pills for **Game Top-Up** and **Giftcard Vault**.
 - **Upcoming & Live Event Deals**: Real-time sales tags, original price strike-throughs, and 1-click purchase actions.
